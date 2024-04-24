@@ -39,7 +39,7 @@ function proses() {
   let cek = (parseInt(hsl) === nilai_hasil) ? true : false;
   if (cek){
     let konten = '';
-    for (let index = n1; index < n2; index++) {
+    for (let index = n1; index <= n2; index++) {
       konten+=index + '<br>';    
     }
     console.log(konten);
